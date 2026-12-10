@@ -1,0 +1,10 @@
+/.venv/
+/.venv-colab/
+/build/
+/dist/
+/regression-api.spec
+__pycache__/
+*.joblib
+/test-data.csv
+/submissions.csv
+/submissions.csv.bak

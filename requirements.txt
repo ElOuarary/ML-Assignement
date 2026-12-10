@@ -1,0 +1,7 @@
+fastapi>=0.115,<1
+joblib>=1.4,<2
+numpy>=1.26,<3
+pandas>=2.2,<4
+python-multipart>=0.0.22,<1
+scikit-learn==1.6.1
+uvicorn>=0.30,<1
